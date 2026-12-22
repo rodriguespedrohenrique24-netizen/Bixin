@@ -1,1 +1,15 @@
-commands/ajuda.js.
+
+module.exports = {
+  name: "ajuda",
+  description: "Mostra os comandos do Bixin",
+
+  async execute(interaction) {
+    await interaction.reply({
+      content:
+        "💙 Olá! Eu sou o Sr Bixin!\n\n" +
+        "🚀 Estou sendo desenvolvido!\n" +
+        "🧠 Em breve terei muitos comandos incríveis.",
+      ephemeral: true
+    });
+  }
+};
