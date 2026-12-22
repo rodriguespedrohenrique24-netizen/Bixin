@@ -1,0 +1,14 @@
+
+{
+  "name": "sr-bixin",
+  "version": "1.0.0",
+  "description": "Bot multifuncional Sr Bixin para Discord",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.0.0",
+    "dotenv": "^16.4.7"
+  }
+}
