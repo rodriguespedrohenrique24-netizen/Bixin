@@ -18,8 +18,7 @@ const commandFiles = fs
   .filter(file => file.endsWith(".js"));
 
 for (const file of commandFiles) {
-  const filePath = path.join(commandsPath, file);
-  const command = require(filePath);
+  const command = require(path.join(commandsPath, file));
 
   commands.push({
     name: command.name,
