@@ -8,6 +8,9 @@ const {
   Events
 } = require("discord.js");
 
+const fs = require("node:fs");
+const path = require("node:path");
+
 const client = new Client({
   intents: [
     GatewayIntentBits.Guilds,
@@ -19,8 +22,6 @@ const client = new Client({
 });
 
 client.commands = new Collection();
-const fs = require("node:fs");
-const path = require("node:path");
 
 const commandsPath = path.join(__dirname, "commands");
 
@@ -31,6 +32,7 @@ for (const file of commandFiles) {
   const command = require(path.join(commandsPath, file));
   client.commands.set(command.name, command);
 }
+
 client.once(Events.ClientReady, (bot) => {
   console.log(`💙 ${bot.user.tag} está online!`);
 });
